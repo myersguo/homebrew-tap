@@ -1,6 +1,6 @@
 cask "agm" do
-  version "0.10.0"
-  sha256 "30687d715034794817b129c85b47f9ac0959451a41f22aa3c2a34e7857efd53c"
+  version "0.11.0"
+  sha256 "034a94aa6610f6927e2d87a44ff4820354d7975bfb44a6a78e8f34a4fd1e2bcd"
 
   url "https://github.com/myersguo/agm/releases/download/v#{version}/AGM-#{version}-macos-arm64-unsigned.zip"
   name "AGM"
