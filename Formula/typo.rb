@@ -1,8 +1,8 @@
 class Typo < Formula
   desc "Local Markdown editor with live preview"
   homepage "https://github.com/myersguo/typo"
-  url "https://github.com/myersguo/typo/releases/download/v0.3.5/typo-0.3.5-source.tar.gz"
-  sha256 "bfee311b8e986f3307c6cf4ff0baa0a3bad253559e705f9ad0bb3cf729148407"
+  url "https://github.com/myersguo/typo/releases/download/v0.3.6/typo-0.3.6-source.tar.gz"
+  sha256 "1a4d91460ceed332e4cbd8b6cf1244ab496915c1796ff56102a2b2b496652522"
   license "MIT"
 
   depends_on arch: :arm64
