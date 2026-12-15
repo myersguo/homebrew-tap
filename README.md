@@ -4,7 +4,8 @@ Homebrew tap for [MDB](https://github.com/myersguo/mdb),
 [CDisk](https://github.com/myersguo/cdisk),
 [AGM](https://github.com/myersguo/agm),
 [LCoder](https://github.com/myersguo/LCoder),
-[Local Recorder](https://github.com/myersguo/local-recorder), and
+[Local Recorder](https://github.com/myersguo/local-recorder),
+[Musica](https://github.com/myersguo/musica), and
 [Typo](https://github.com/myersguo/typo).
 
 ## Application casks
@@ -15,6 +16,7 @@ brew install --cask myersguo/tap/cdisk
 brew install --cask myersguo/tap/agm
 brew install --cask myersguo/tap/lcoder
 brew install --cask myersguo/tap/local-recorder
+brew install --cask myersguo/tap/musica
 ```
 
 These builds are not notarized yet; if Gatekeeper blocks the first launch,
