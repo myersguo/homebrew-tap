@@ -8,7 +8,7 @@ cask "musica" do
   homepage "https://github.com/myersguo/musica"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Musica.app"
 
