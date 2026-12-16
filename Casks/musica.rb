@@ -1,10 +1,10 @@
 cask "musica" do
-  version "0.4.1"
-  sha256 "c7964e287b1b475035f051a8fcb1aa92e7f201d83c389f65f0047323ea75ad78"
+  version "0.8.0"
+  sha256 "6a0e178e0ae9920235118374408326cecf23ada4a392d0a04a92b366ab17e161"
 
   url "https://github.com/myersguo/musica/releases/download/v#{version}/Musica-#{version}-macos-arm64.zip"
   name "Musica"
-  desc "Music player for local files, NetEase Cloud Music, QQ Music and Qishui Music"
+  desc "Music player for local files, Subsonic, Navidrome, WebDAV and online music"
   homepage "https://github.com/myersguo/musica"
 
   depends_on arch: :arm64
