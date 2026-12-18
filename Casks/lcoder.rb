@@ -1,6 +1,6 @@
 cask "lcoder" do
-  version "0.1.5"
-  sha256 "24499a8bc76fee87cc8ad3faeedb2c7dff991b1dd36e86d8d81fc78c5fce95ab"
+  version "0.1.6"
+  sha256 "875be01fcdfae13f25b905ff636375a2f0f2d81fccde143ed2b2d1e602f37353"
 
   url "https://github.com/myersguo/LCoder/releases/download/v#{version}/LCoder-#{version}-macos-arm64-unsigned.zip"
   name "LCoder"
